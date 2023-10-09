@@ -37,3 +37,5 @@ The `token` contains an Ed25519-signed, base64 encoded JWT, which you can decode
   "exp": 1696879555 // exp: Expires at
 }
 ```
+
+If the repository's public Ed25519 key is available, you can optionally validate repository tokens. This is usually only useful if you're using the repository as a source of truth to authenticate users in another system.
