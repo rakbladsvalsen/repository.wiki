@@ -25,4 +25,18 @@ A format entitlement is simply a 1:1 relationship that maps a format to a user. 
 
 Entitlements have no effects on admin users: they can already read and write ALL formats.
 
+# Upload session(s)
+
+Upload sessions are created when you save one or more entries into a format. These upload sessions always associate at least one record to a particular point in time. 
+This is done to associate potentially thousands of entries to a particular upload session.
+
+# Records
+
+Records are the heart of this solution. A record is, as the name suggests, just a record, an individual piece of information. 
+
+When you upload data into a format (usually in a list of _records_), the system takes that list and converts each item into an individual record. 
+
+You can then query all this data using the RESTful interface, using the built-in filter functions.
+
+
 
