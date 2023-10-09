@@ -36,7 +36,7 @@ Records are the heart of this solution. A record is, as the name suggests, a rec
 
 When you upload data into a format (usually in a list of _records_), the system takes that list and converts each item into an individual record. 
 
-You can then query all this data using the RESTful interface, using the built-in filter functions.
+You can then query all this data using the RESTful interface. The interface allows you to query the records using quite a lot of filters.
 
 
 
