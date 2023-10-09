@@ -32,7 +32,7 @@ This is done to associate potentially thousands of entries to a particular uploa
 
 # Records
 
-Records are the heart of this solution. A record is, as the name suggests, just a record, an individual piece of information. 
+Records are the heart of this solution. A record is, as the name suggests, a record is just a record, an individual piece of information. 
 
 When you upload data into a format (usually in a list of _records_), the system takes that list and converts each item into an individual record. 
 
